@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1526"/>
+      <stop offset="1" stop-color="#070b14"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="0.5" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#93c5fd"/>
+      <animate attributeName="x1" values="0;1;0" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="180" cy="70" r="60" fill="#2563eb" opacity="0.20">
+    <animate attributeName="cy" values="70;100;70" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.12;0.28;0.12" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="220" r="90" fill="#1d4ed8" opacity="0.18">
+    <animate attributeName="cy" values="220;185;220" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="600" cy="60" r="34" fill="#60a5fa" opacity="0.16">
+    <animate attributeName="cx" values="560;650;560" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <g fill="#f7f3fb">
+    <path d="M548 128l-14-38 30 20c12-5 24-7 36-7s24 2 36 7l30-20-14 38c6 8 9 16 9 24 0 27-27 45-61 45s-61-18-61-45c0-8 3-16 9-24Z"/>
+    <circle cx="578" cy="148" r="13" fill="#0b0910"/>
+    <circle cx="622" cy="148" r="13" fill="#0b0910"/>
+    <path d="M591 148h18" stroke="#0b0910" stroke-width="5"/>
+    <path d="m600 172 5-3 5 3-5 6Z" fill="#172554"/>
+  </g>
+  <text x="600" y="252" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="10" fill="url(#titleGrad)">JARVIS</text>
+  <text x="600" y="282" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="4" fill="#93a7c4">YOUR AI DESKTOP COPILOT</text>
+</svg>
